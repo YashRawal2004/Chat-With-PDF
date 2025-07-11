@@ -10,6 +10,8 @@ from langchain.chains import ConversationalRetrievalChain
 from langchain.chat_models import ChatOpenAI
 from htmlTemplates import css, bot_template, user_template
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 
